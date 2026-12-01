@@ -185,10 +185,18 @@
   "Experiences": [
     {
       "id": 0,
+      "img": "https://choreolabs.com/themes/wso2theme/images/choreo/cl/assets/brand/choreo-mark-navy.svg",
+      "brandLogo": true,
+      "role": "Senior Software Engineer",
+      "company": "Choreo Labs",
+      "date": "December 2026 - Present"
+    },
+    {
+      "id": 1,
       "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXvJgusc3q-rczhrVis6S9LezPgl-mO9WSow&s",
       "role": "Senior Software Engineer",
       "company": "Sysco LABS Sri Lanka",
-      "date": "February 2026 - Present",
+      "date": "February 2026 - November 2026",
       "desc": "Leading the modernization and cross-functional initiatives by building real-time Kafka/Flink data pipelines, enhancing Elasticsearch search capabilities, and delivering end-to-end product features.",
       "skills": [
         "Spring Boot", 
@@ -201,7 +209,7 @@
       ]
     },
     {
-      "id": 1,
+      "id": 2,
       "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXvJgusc3q-rczhrVis6S9LezPgl-mO9WSow&s",
       "role": "Software Engineer",
       "company": "Sysco LABS Sri Lanka",
@@ -218,7 +226,7 @@
       ]
     },
     {
-      "id": 2,
+      "id": 3,
       "img": "https://images.credly.com/size/400x400/images/c719d58f-88ec-447a-82a3-ab92131ae073/blob.png",
       "role": "Software Engineer Intern",
       "company": "IFS R & D International (Pvt.) Ltd",

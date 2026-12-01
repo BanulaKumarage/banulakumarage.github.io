@@ -77,11 +77,32 @@ const Top = styled.div`
 
 const Image = styled.img`
     height: 50px;
+    width: 50px;
+    object-fit: contain;
     background-color: #000;
     border-radius: 10px;
     margin-top: 4px;
+    flex-shrink: 0;
     @media only screen and (max-width: 768px){
         height: 40px;
+        width: 40px;
+    }
+`
+
+const BrandLogo = styled.img`
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+    background-color: #FFFFFF;
+    padding: 8px;            /* clear space ≈ ¼ of the mark height */
+    box-sizing: border-box;  /* padding stays inside the 50px so it lines up with the others */
+    border-radius: 10px;
+    margin-top: 4px;
+    flex-shrink: 0;
+    @media only screen and (max-width: 768px){
+        width: 40px;
+        height: 40px;
+        padding: 6px;
     }
 `
 
@@ -148,7 +169,10 @@ const ExperienceCard = ({ experience }) => {
     return (
         <Card>
             <Top>
-                <Image src={experience.img} />
+                {experience.brandLogo
+                    ? <BrandLogo src={experience.img} alt={`${experience.company} logo`} />
+                    : <Image src={experience.img} alt={`${experience.company} logo`} />
+                }
                 <Body>
                     <Role>{experience.role}</Role>
                     <Company>{experience.company}</Company>
