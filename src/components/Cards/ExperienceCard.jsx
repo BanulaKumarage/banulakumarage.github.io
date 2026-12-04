@@ -169,10 +169,10 @@ const ExperienceCard = ({ experience }) => {
     return (
         <Card>
             <Top>
-                {experience.brandLogo
+                {/*{experience.brandLogo
                     ? <BrandLogo src={experience.img} alt={`${experience.company} logo`} />
                     : <Image src={experience.img} alt={`${experience.company} logo`} />
-                }
+                }*/}
                 <Body>
                     <Role>{experience.role}</Role>
                     <Company>{experience.company}</Company>
